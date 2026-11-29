@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>IUPAC Namer — organic compound ka IUPAC naam turant</title>
+<title>IUPAC NAMAKARAN — organic compound ka IUPAC naam turant</title>
 <meta name="description" content="Chinha code daaliye ya structure click karke banaiye — IUPAC organic nomenclature ka naam, formula, step-by-step reasoning aur writing guide.">
 <style>:root{
   --ink:#241c10; --muted:#6b6252; --line:#eee2cb; --bg:#fdfaf1; --card:#ffffff;
@@ -221,14 +221,14 @@ footer .dot{opacity:.4;margin:0 6px}
       </svg>
     </div>
     <div class="brand-text">
-      <h1>IUPAC Namer</h1>
+      <h1>IUPAC NAMAKARAN</h1>
       <p class="tagline">Enter a structure → systematic IUPAC name, formula and full reasoning.</p>
     </div>
     <button class="view-btn" id="viewBtn" data-view="guide">Guide</button>
   </header>
 
-  <!-- ======================= NAMER VIEW ======================= -->
-  <div class="grid" id="namerView">
+  <!-- ======================= NAMAKARAN VIEW ======================= -->
+  <div class="grid" id="NAMAKARANView">
 
     <!-- ---------------- input ---------------- -->
     <section class="panel">
@@ -283,8 +283,8 @@ footer .dot{opacity:.4;margin:0 6px}
   <!-- ======================= GUIDE VIEW ======================= -->
   <div id="guideView" hidden>
     <div class="ghead">
-      <button class="back" data-view="namer">← Back to namer</button>
-      <button class="cta" data-view="namer">Try a code</button>
+      <button class="back" data-view="NAMAKARAN">← Back to NAMAKARAN</button>
+      <button class="cta" data-view="NAMAKARAN">Try a code</button>
     </div>
 
     <h2 class="gtitle">Chinha Guide</h2>
@@ -293,8 +293,8 @@ footer .dot{opacity:.4;margin:0 6px}
     <section class="gcard">
       <h3>What is a Chinha code?</h3>
       <p class="sub">One line = one molecule.</p>
-      <p style="margin:0">The namer reads the standard chemical line notation (SMILES) and calls it <b>Chinha</b> — a sign for the structure. You write atoms and bonds in a row, and hydrogens are added automatically. For example <code>CC(C)CC=O</code> is <b>3-methylbutanal</b>: four carbons in a chain, a methyl branch on carbon 3, and an <code>=O</code> at the end.</p>
-      <div class="callout">Tip: write the parent chain first, then branches in brackets, then the functional group at the end. The namer will tell you if something is wrong.</div>
+      <p style="margin:0">The NAMAKARAN reads the standard chemical line notation (SMILES) and calls it <b>Chinha</b> — a sign for the structure. You write atoms and bonds in a row, and hydrogens are added automatically. For example <code>CC(C)CC=O</code> is <b>3-methylbutanal</b>: four carbons in a chain, a methyl branch on carbon 3, and an <code>=O</code> at the end.</p>
+      <div class="callout">Tip: write the parent chain first, then branches in brackets, then the functional group at the end. The NAMAKARAN will tell you if something is wrong.</div>
     </section>
 
     <section class="gcard">
@@ -312,7 +312,7 @@ footer .dot{opacity:.4;margin:0 6px}
 
     <section class="gcard">
       <h3>Functional groups — cheat sheet</h3>
-      <p class="sub">Every code below is tested; the name column is exactly what this namer gives.</p>
+      <p class="sub">Every code below is tested; the name column is exactly what this NAMAKARAN gives.</p>
       <div class="tablewrap">
         <table>
           <thead><tr><th>Group</th><th>How it looks in a code</th><th>Example code</th><th>Name</th></tr></thead>
@@ -350,7 +350,7 @@ footer .dot{opacity:.4;margin:0 6px}
         <li>Add the branch on the third carbon. Brackets go after the atom it hangs from.<br><code>CC(C)CC</code><span class="out">2-methylbutane</span></li>
         <li>Add the functional group at the chain end.<br><code>CC(C)CC=O</code><span class="out">3-methylbutanal</span></li>
       </ol>
-      <div class="callout">The name changed when the group was added — the <b>most senior</b> group decides the suffix, and the chain is renumbered to give it the lowest number. The namer’s “How the name is built” panel shows each of these steps.</div>
+      <div class="callout">The name changed when the group was added — the <b>most senior</b> group decides the suffix, and the chain is renumbered to give it the lowest number. The NAMAKARAN’s “How the name is built” panel shows each of these steps.</div>
     </section>
 
     <section class="gcard">
@@ -374,14 +374,14 @@ footer .dot{opacity:.4;margin:0 6px}
         <li><b>Examples:</b> ethanoic acid <code>C2H4O2</code>, benzene <code>C6H6</code>, glycerol <code>C3H8O3</code>, urea <code>CH4N2O</code>, glucose <code>C6H12O6</code>.</li>
         <li><b>Salts and ions:</b> the metal or cation comes first — <code>NaCl</code>, <code>CaCO3</code>, <code>CH3COONa</code>.</li>
       </ul>
-      <div class="callout">A formula alone does not fix the structure: <code>C3H6O</code> can be propanal or propanone. That is why a Chinha code is needed to get one exact IUPAC name. The namer shows the formula next to every name, so you can check your own answer.</div>
+      <div class="callout">A formula alone does not fix the structure: <code>C3H6O</code> can be propanal or propanone. That is why a Chinha code is needed to get one exact IUPAC name. The NAMAKARAN shows the formula next to every name, so you can check your own answer.</div>
     </section>
 
-    <div class="gfoot">IUPAC Namer <span class="dot">•</span> v1.2 <span class="dot">•</span> build 2026-11-29 <span class="dot">•</span> <button class="linklike" data-view="namer">back to the namer</button></div>
+    <div class="gfoot">IUPAC NAMAKARAN <span class="dot">•</span> v1.2 <span class="dot">•</span> build 2026-11-29 <span class="dot">•</span> <button class="linklike" data-view="NAMAKARAN">back to the NAMAKARAN</button></div>
   </div>
 
   <footer>
-    <div>IUPAC Namer <span class="dot">•</span> v1.2 <span class="dot">•</span> build 2026-11-29 <span class="dot">•</span> <button class="linklike" data-view="guide">Chinha guide</button></div>
+    <div>IUPAC NAMAKARAN <span class="dot">•</span> v1.2 <span class="dot">•</span> build 2026-11-29 <span class="dot">•</span> <button class="linklike" data-view="guide">Chinha guide</button></div>
     <div class="legend">
       <span><i class="swatch" style="background:#e5484d"></i>Oxygen</span>
       <span><i class="swatch" style="background:#2f6fed"></i>Nitrogen</span>
@@ -1292,7 +1292,7 @@ footer .dot{opacity:.4;margin:0 6px}
 });
 </script>
 <script>/* =====================================================================
-   draw.js — 2D layout + SVG rendering for the IUPAC namer
+   draw.js — 2D layout + SVG rendering for the IUPAC NAMAKARAN
    Depends on core.js (window.IUPAC)
    ===================================================================== */
 (function (root) {
@@ -1512,7 +1512,7 @@ footer .dot{opacity:.4;margin:0 6px}
 })(typeof self !== 'undefined' ? self : this);
 </script>
 <script>/* =====================================================================
-   app.js — UI for the IUPAC namer
+   app.js — UI for the IUPAC NAMAKARAN
    ===================================================================== */
 (function () {
   'use strict';
@@ -1777,12 +1777,12 @@ footer .dot{opacity:.4;margin:0 6px}
   /* ---------------------------- view switch ---------------------------- */
   function setView(v) {
     const guide = v === 'guide';
-    const namer = $('#namerView'), gv = $('#guideView'), btn = $('#viewBtn');
-    if (!namer || !gv) return;
-    namer.hidden = guide;
+    const NAMAKARAN = $('#NAMAKARANView'), gv = $('#guideView'), btn = $('#viewBtn');
+    if (!NAMAKARAN || !gv) return;
+    NAMAKARAN.hidden = guide;
     gv.hidden = !guide;
-    btn.dataset.view = guide ? 'namer' : 'guide';
-    btn.textContent = guide ? '\u2190 Namer' : 'Guide';
+    btn.dataset.view = guide ? 'NAMAKARAN' : 'guide';
+    btn.textContent = guide ? '\u2190 NAMAKARAN' : 'Guide';
     window.scrollTo({ top: 0, behavior: 'smooth' });
     if (!guide && state.mode === 'build') buildRender();
   }
